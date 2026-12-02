@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "windowscraft",
+  "version": "${version}",
+  "name": "Windows Craft",
+  "description": "A simulated Windows 10 computer inside Minecraft.",
+  "authors": ["Windows Craft Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.windowscraft.WindowsCraft"],
+    "client": ["com.windowscraft.client.WindowsCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
